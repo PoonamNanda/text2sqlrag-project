@@ -295,6 +295,7 @@ class TextToSQLService:
     """
 
     def __init__(self, database_url: str | None = None, openai_api_key: str | None = None, query_cache_service=None):
+        logger.info("Initializing Text-to-SQL Service with Vanna 2.0 Agent...{database_url}")
         """
         Initialize the Text-to-SQL service with Vanna 2.0 Agent.
 

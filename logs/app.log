@@ -1,0 +1,256 @@
+2026-01-25 10:33:04 - rag_app - INFO - [main.py:1388] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:00:23 - rag_app - INFO - [main.py:1388] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:00:45 - rag_app - INFO - [main.py:1389] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:00:55 - rag_app - INFO - [main.py:1390] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:01:07 - rag_app - INFO - [main.py:996] - ##########2SQL service not initialized - cannot generate SQL
+2026-01-25 11:01:55 - rag_app - INFO - [main.py:1391] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:03:01 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:03:10 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:03:38 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:04:30 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:04:58 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:05:10 - rag_app - INFO - [main.py:995] - None
+2026-01-25 11:05:10 - rag_app - INFO - [main.py:997] - ##########2SQL service not initialized - cannot generate SQL
+2026-01-25 11:09:03 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:09:39 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:12:32 - rag_app - INFO - [main.py:995] - None
+2026-01-25 11:12:32 - rag_app - INFO - [main.py:997] - ##########2SQL service not initialized - cannot generate SQL
+2026-01-25 11:21:14 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1264] - Storage directories initialized: \tmp\uploads, \tmp\cached_chunks
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1266] - ============================================================
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1267] - Starting Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1268] - ============================================================
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1269] - Phase 0: Foundation Setup - COMPLETE
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1270] - Phase 1: Document RAG MVP - COMPLETE
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1271] - Phase 2: Text-to-SQL Foundation - COMPLETE
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1272] - Phase 3: Query Routing - COMPLETE
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1273] - Phase 4: Evaluation & Monitoring - COMPLETE
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1274] - Phase 5: Polish & Documentation - COMPLETE
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1275] - Phase 6: Docker Deployment - COMPLETE
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1276] - ============================================================
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1277] - ALL PHASES COMPLETE - PRODUCTION READY!
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1278] - ============================================================
+2026-01-25 11:21:26 - rag_app - INFO - [main.py:1284] - Initializing OPIK monitoring...
+2026-01-25 11:21:29 - rag_app - WARNING - [main.py:1311] - Failed to initialize OPIK: EOF when reading a line
+2026-01-25 11:21:29 - rag_app - INFO - [main.py:1318] - Initializing query cache service (Redis)...
+2026-01-25 11:21:30 - rag_app - INFO - [main.py:1324] - ✓ Query cache service initialized and connected!
+2026-01-25 11:21:30 - rag_app - INFO - [main.py:1325] -   Cache TTL: RAG=3600s, Embeddings=604800s, SQL Gen=86400s, SQL Results=900s
+2026-01-25 11:21:30 - rag_app - INFO - [main.py:1337] - Initializing Document RAG services...
+2026-01-25 11:21:34 - rag_app.vector_service - INFO - [vector_service.py:63] - Connected to Pinecone index: rag-documents
+2026-01-25 11:21:34 - rag_app - INFO - [main.py:1342] - ✓ Document RAG services initialized!
+2026-01-25 11:21:34 - rag_app - INFO - [main.py:1353] - Initializing Text-to-SQL service...
+2026-01-25 11:21:34 - rag_app.sql_service - INFO - [sql_service.py:298] - Initializing Text-to-SQL Service with Vanna 2.0 Agent...{database_url}
+2026-01-25 11:21:34 - rag_app.sql_service - INFO - [sql_service.py:68] - Configuring SQL LLM with deterministic settings: temperature=0.0, top_p=0.1, seed=42
+2026-01-25 11:21:34 - rag_app.sql_service - INFO - [sql_service.py:115] - Using Pinecone for SQL Agent memory (index: vanna-sql-training)
+2026-01-25 11:21:34 - rag_app.sql_service - INFO - [sql_service.py:135] - ✓ Vanna 2.0 Agent initialized successfully
+2026-01-25 11:21:34 - rag_app - INFO - [main.py:1355] - Training Vanna on database schema and examples...
+2026-01-25 11:21:34 - rag_app.sql_service - INFO - [sql_service.py:343] - Preparing schema context for Vanna 2.0...
+2026-01-25 11:21:34 - rag_app.sql_service - INFO - [sql_service.py:349] - ✓ Schema context prepared for Vanna 2.0 Agent!
+2026-01-25 11:21:34 - rag_app - INFO - [main.py:1357] - ✓ Text-to-SQL service initialized and trained!
+2026-01-25 11:21:34 - rag_app - INFO - [main.py:1368] - Initializing document cache service (S3/local)...
+2026-01-25 11:21:36 - rag_app.cache_service - WARNING - [cache_service.py:50] - Failed to initialize S3 storage: Access denied to S3 bucket 'my-rag-cache-bucket'. Falling back to local.
+2026-01-25 11:21:36 - rag_app - INFO - [main.py:1370] - ✓ Document cache service initialized!
+2026-01-25 11:21:36 - rag_app - INFO - [main.py:1375] - ============================================================
+2026-01-25 11:21:36 - rag_app - INFO - [main.py:1376] - API is ready!
+2026-01-25 11:21:36 - rag_app - INFO - [main.py:1377] - ============================================================
+2026-01-25 11:21:50 - rag_app - INFO - [main.py:995] - <app.services.sql_service.TextToSQLService object at 0x0000019EB6E4B740>
+2026-01-25 11:22:03 - rag_app.sql_service - INFO - [sql_service.py:514] - SQL generation cache MISS - cached for 'how many customers are there?...' (TTL: 86400s)
+2026-01-25 11:22:03 - rag_app.sql_service - INFO - [sql_service.py:232] - Executing SQL directly: SELECT COUNT(*) as customer_count FROM customers;...
+2026-01-25 11:22:03 - rag_app.sql_service - INFO - [sql_service.py:255] - Resolved aws-1-ap-south-1.pooler.supabase.com to IPv4: 3.111.225.200
+2026-01-25 11:22:04 - rag_app.sql_service - INFO - [sql_service.py:279] - ✓ SQL executed successfully: 1 rows returned
+2026-01-25 11:22:04 - rag_app.sql_service - INFO - [sql_service.py:616] - SQL result cache MISS - cached for 'SELECT COUNT(*) as customer_count FROM customers;...' (TTL: 900s)
+2026-01-25 11:24:19 - rag_app - INFO - [main.py:995] - <app.services.sql_service.TextToSQLService object at 0x0000019EB6E4B740>
+2026-01-25 11:24:20 - rag_app.sql_service - INFO - [sql_service.py:471] - SQL generation cache HIT for question: 'how many customers are there?...'
+2026-01-25 11:24:20 - rag_app.sql_service - INFO - [sql_service.py:585] - SQL result cache HIT for query: 'SELECT COUNT(*) as customer_count FROM customers;...'
+2026-01-25 11:28:31 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1264] - Storage directories initialized: \tmp\uploads, \tmp\cached_chunks
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1266] - ============================================================
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1267] - Starting Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1268] - ============================================================
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1269] - Phase 0: Foundation Setup - COMPLETE
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1270] - Phase 1: Document RAG MVP - COMPLETE
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1271] - Phase 2: Text-to-SQL Foundation - COMPLETE
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1272] - Phase 3: Query Routing - COMPLETE
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1273] - Phase 4: Evaluation & Monitoring - COMPLETE
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1274] - Phase 5: Polish & Documentation - COMPLETE
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1275] - Phase 6: Docker Deployment - COMPLETE
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1276] - ============================================================
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1277] - ALL PHASES COMPLETE - PRODUCTION READY!
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1278] - ============================================================
+2026-01-25 11:40:33 - rag_app - INFO - [main.py:1284] - Initializing OPIK monitoring...
+2026-01-25 11:40:36 - rag_app - WARNING - [main.py:1311] - Failed to initialize OPIK: EOF when reading a line
+2026-01-25 11:40:36 - rag_app - INFO - [main.py:1318] - Initializing query cache service (Redis)...
+2026-01-25 11:40:36 - rag_app - INFO - [main.py:1324] - ✓ Query cache service initialized and connected!
+2026-01-25 11:40:36 - rag_app - INFO - [main.py:1325] -   Cache TTL: RAG=3600s, Embeddings=604800s, SQL Gen=86400s, SQL Results=900s
+2026-01-25 11:40:36 - rag_app - INFO - [main.py:1337] - Initializing Document RAG services...
+2026-01-25 11:40:39 - rag_app.vector_service - INFO - [vector_service.py:63] - Connected to Pinecone index: rag-documents
+2026-01-25 11:40:39 - rag_app - INFO - [main.py:1342] - ✓ Document RAG services initialized!
+2026-01-25 11:40:39 - rag_app - INFO - [main.py:1353] - Initializing Text-to-SQL service...
+2026-01-25 11:40:39 - rag_app.sql_service - INFO - [sql_service.py:298] - Initializing Text-to-SQL Service with Vanna 2.0 Agent...{database_url}
+2026-01-25 11:40:40 - rag_app.sql_service - INFO - [sql_service.py:68] - Configuring SQL LLM with deterministic settings: temperature=0.0, top_p=0.1, seed=42
+2026-01-25 11:40:40 - rag_app.sql_service - INFO - [sql_service.py:115] - Using Pinecone for SQL Agent memory (index: vanna-sql-training)
+2026-01-25 11:40:40 - rag_app.sql_service - INFO - [sql_service.py:135] - ✓ Vanna 2.0 Agent initialized successfully
+2026-01-25 11:40:40 - rag_app - INFO - [main.py:1355] - Training Vanna on database schema and examples...
+2026-01-25 11:40:40 - rag_app.sql_service - INFO - [sql_service.py:343] - Preparing schema context for Vanna 2.0...
+2026-01-25 11:40:40 - rag_app.sql_service - INFO - [sql_service.py:349] - ✓ Schema context prepared for Vanna 2.0 Agent!
+2026-01-25 11:40:40 - rag_app - INFO - [main.py:1357] - ✓ Text-to-SQL service initialized and trained!
+2026-01-25 11:40:40 - rag_app - INFO - [main.py:1368] - Initializing document cache service (S3/local)...
+2026-01-25 11:40:41 - rag_app.cache_service - WARNING - [cache_service.py:50] - Failed to initialize S3 storage: Access denied to S3 bucket 'my-rag-cache-bucket'. Falling back to local.
+2026-01-25 11:40:41 - rag_app - INFO - [main.py:1370] - ✓ Document cache service initialized!
+2026-01-25 11:40:41 - rag_app - INFO - [main.py:1375] - ============================================================
+2026-01-25 11:40:41 - rag_app - INFO - [main.py:1376] - API is ready!
+2026-01-25 11:40:41 - rag_app - INFO - [main.py:1377] - ============================================================
+2026-01-25 11:41:17 - rag_app - INFO - [main.py:234] - Document ID computed: 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233
+2026-01-25 11:41:17 - rag_app - INFO - [main.py:251] - Cache MISS for document: rag.pdf (ID: 23e3249e...)
+2026-01-25 11:41:17 - rag_app - INFO - [main.py:259] - Parsing and chunking document with context awareness: rag.pdf
+2026-01-25 11:41:27 - rag_app.document_service - INFO - [document_service.py:314] - Using Docling for context-aware chunking: rag.pdf
+2026-01-25 11:41:27 - rag_app.docling_service - INFO - [docling_service.py:45] - Converting document with Docling: rag.pdf
+2026-01-25 11:44:01 - rag_app.docling_service - INFO - [docling_service.py:50] - Document converted successfully: 370 text elements
+2026-01-25 11:44:02 - rag_app.docling_service - INFO - [docling_service.py:102] - Chunking with HybridChunker (max_tokens=512, merge_peers=True)
+2026-01-25 11:44:02 - rag_app.docling_service - INFO - [docling_service.py:107] - Generated 61 raw semantic chunks, merging to target 256-512 tokens
+2026-01-25 11:44:02 - rag_app.docling_service - INFO - [docling_service.py:156] - After merging: 51 chunks (avg 356.5 tokens)
+2026-01-25 11:44:02 - rag_app.docling_service - INFO - [docling_service.py:212] - Sample chunk metadata - Headings: [], Pages: []
+2026-01-25 11:44:02 - rag_app.docling_service - INFO - [docling_service.py:249] - Successfully processed rag.pdf: 51 chunks with context
+2026-01-25 11:44:02 - rag_app.document_service - INFO - [document_service.py:317] - Docling chunking complete: 51 chunks with heading context
+2026-01-25 11:44:02 - rag_app - INFO - [main.py:266] - Created 51 context-aware chunks (target 256-512 tokens)
+2026-01-25 11:44:02 - rag_app - INFO - [main.py:269] - Generating embeddings for 51 chunks...
+2026-01-25 11:44:34 - rag_app.cache_service - INFO - [cache_service.py:124] - Saved original document 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233.pdf
+2026-01-25 11:44:34 - rag_app - INFO - [main.py:282] - Saved original document to storage: 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233
+2026-01-25 11:44:34 - rag_app.cache_service - INFO - [cache_service.py:165] - Cached 51 chunks for 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233 (type: pdf)
+2026-01-25 11:44:34 - rag_app - INFO - [main.py:305] - Saved cache data (chunks, embeddings, metadata): 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233
+2026-01-25 11:44:34 - rag_app - INFO - [main.py:312] - Storing 51 vectors in Pinecone...
+2026-01-25 11:44:37 - rag_app.vector_service - INFO - [vector_service.py:128] - Successfully upserted 51 vectors to Pinecone
+2026-01-25 11:49:30 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1264] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1266] - ============================================================
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1267] - Starting Multi-Source RAG + Text-to-SQL API...
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1268] - ============================================================
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1269] - Phase 0: Foundation Setup - COMPLETE
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1270] - Phase 1: Document RAG MVP - COMPLETE
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1271] - Phase 2: Text-to-SQL Foundation - COMPLETE
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1272] - Phase 3: Query Routing - COMPLETE
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1273] - Phase 4: Evaluation & Monitoring - COMPLETE
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1274] - Phase 5: Polish & Documentation - COMPLETE
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1275] - Phase 6: Docker Deployment - COMPLETE
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1276] - ============================================================
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1277] - ALL PHASES COMPLETE - PRODUCTION READY!
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1278] - ============================================================
+2026-01-25 11:52:40 - rag_app - INFO - [main.py:1284] - Initializing OPIK monitoring...
+2026-01-25 11:52:43 - rag_app - WARNING - [main.py:1311] - Failed to initialize OPIK: EOF when reading a line
+2026-01-25 11:52:43 - rag_app - INFO - [main.py:1318] - Initializing query cache service (Redis)...
+2026-01-25 11:52:44 - rag_app - INFO - [main.py:1324] - ✓ Query cache service initialized and connected!
+2026-01-25 11:52:44 - rag_app - INFO - [main.py:1325] -   Cache TTL: RAG=3600s, Embeddings=604800s, SQL Gen=86400s, SQL Results=900s
+2026-01-25 11:52:44 - rag_app - INFO - [main.py:1337] - Initializing Document RAG services...
+2026-01-25 11:52:46 - rag_app.vector_service - INFO - [vector_service.py:63] - Connected to Pinecone index: rag-documents
+2026-01-25 11:52:47 - rag_app - INFO - [main.py:1342] - ✓ Document RAG services initialized!
+2026-01-25 11:52:47 - rag_app - INFO - [main.py:1353] - Initializing Text-to-SQL service...
+2026-01-25 11:52:47 - rag_app.sql_service - INFO - [sql_service.py:298] - Initializing Text-to-SQL Service with Vanna 2.0 Agent...{database_url}
+2026-01-25 11:52:47 - rag_app.sql_service - INFO - [sql_service.py:68] - Configuring SQL LLM with deterministic settings: temperature=0.0, top_p=0.1, seed=42
+2026-01-25 11:52:47 - rag_app.sql_service - INFO - [sql_service.py:115] - Using Pinecone for SQL Agent memory (index: vanna-sql-training)
+2026-01-25 11:52:47 - rag_app.sql_service - INFO - [sql_service.py:135] - ✓ Vanna 2.0 Agent initialized successfully
+2026-01-25 11:52:47 - rag_app - INFO - [main.py:1355] - Training Vanna on database schema and examples...
+2026-01-25 11:52:47 - rag_app.sql_service - INFO - [sql_service.py:343] - Preparing schema context for Vanna 2.0...
+2026-01-25 11:52:47 - rag_app.sql_service - INFO - [sql_service.py:349] - ✓ Schema context prepared for Vanna 2.0 Agent!
+2026-01-25 11:52:47 - rag_app - INFO - [main.py:1357] - ✓ Text-to-SQL service initialized and trained!
+2026-01-25 11:52:47 - rag_app - INFO - [main.py:1368] - Initializing document cache service (S3/local)...
+2026-01-25 11:52:49 - rag_app.cache_service - WARNING - [cache_service.py:50] - Failed to initialize S3 storage: Access denied to S3 bucket 'my-rag-cache-bucket'. Falling back to local.
+2026-01-25 11:52:49 - rag_app - INFO - [main.py:1370] - ✓ Document cache service initialized!
+2026-01-25 11:52:49 - rag_app - INFO - [main.py:1375] - ============================================================
+2026-01-25 11:52:49 - rag_app - INFO - [main.py:1376] - API is ready!
+2026-01-25 11:52:49 - rag_app - INFO - [main.py:1377] - ============================================================
+2026-01-25 11:53:12 - rag_app - INFO - [main.py:234] - Document ID computed: 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233
+2026-01-25 11:53:12 - rag_app - INFO - [main.py:251] - Cache MISS for document: rag.pdf (ID: 23e3249e...)
+2026-01-25 11:53:12 - rag_app - INFO - [main.py:259] - Parsing and chunking document with context awareness: rag.pdf
+2026-01-25 11:53:18 - rag_app.document_service - INFO - [document_service.py:314] - Using Docling for context-aware chunking: rag.pdf
+2026-01-25 11:53:18 - rag_app.docling_service - INFO - [docling_service.py:45] - Converting document with Docling: rag.pdf
+2026-01-25 11:53:54 - rag_app.docling_service - INFO - [docling_service.py:50] - Document converted successfully: 370 text elements
+2026-01-25 11:53:54 - rag_app.docling_service - INFO - [docling_service.py:102] - Chunking with HybridChunker (max_tokens=512, merge_peers=True)
+2026-01-25 11:53:54 - rag_app.docling_service - INFO - [docling_service.py:107] - Generated 61 raw semantic chunks, merging to target 256-512 tokens
+2026-01-25 11:53:54 - rag_app.docling_service - INFO - [docling_service.py:156] - After merging: 51 chunks (avg 356.5 tokens)
+2026-01-25 11:53:54 - rag_app.docling_service - INFO - [docling_service.py:212] - Sample chunk metadata - Headings: [], Pages: []
+2026-01-25 11:53:54 - rag_app.docling_service - INFO - [docling_service.py:249] - Successfully processed rag.pdf: 51 chunks with context
+2026-01-25 11:53:54 - rag_app.document_service - INFO - [document_service.py:317] - Docling chunking complete: 51 chunks with heading context
+2026-01-25 11:53:54 - rag_app - INFO - [main.py:266] - Created 51 context-aware chunks (target 256-512 tokens)
+2026-01-25 11:53:54 - rag_app - INFO - [main.py:269] - Generating embeddings for 51 chunks...
+2026-01-25 11:54:07 - rag_app.cache_service - INFO - [cache_service.py:124] - Saved original document 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233.pdf
+2026-01-25 11:54:07 - rag_app - INFO - [main.py:282] - Saved original document to storage: 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233
+2026-01-25 11:54:07 - rag_app.cache_service - INFO - [cache_service.py:165] - Cached 51 chunks for 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233 (type: pdf)
+2026-01-25 11:54:07 - rag_app - INFO - [main.py:305] - Saved cache data (chunks, embeddings, metadata): 23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233
+2026-01-25 11:54:07 - rag_app - INFO - [main.py:312] - Storing 51 vectors in Pinecone...
+2026-01-25 11:54:11 - rag_app.vector_service - INFO - [vector_service.py:128] - Successfully upserted 51 vectors to Pinecone
+2026-02-03 13:10:03 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1264] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1266] - ============================================================
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1267] - Starting Multi-Source RAG + Text-to-SQL API...
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1268] - ============================================================
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1269] - Phase 0: Foundation Setup - COMPLETE
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1270] - Phase 1: Document RAG MVP - COMPLETE
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1271] - Phase 2: Text-to-SQL Foundation - COMPLETE
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1272] - Phase 3: Query Routing - COMPLETE
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1273] - Phase 4: Evaluation & Monitoring - COMPLETE
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1274] - Phase 5: Polish & Documentation - COMPLETE
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1275] - Phase 6: Docker Deployment - COMPLETE
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1276] - ============================================================
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1277] - ALL PHASES COMPLETE - PRODUCTION READY!
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1278] - ============================================================
+2026-02-07 11:07:07 - rag_app - INFO - [main.py:1284] - Initializing OPIK monitoring...
+2026-02-07 11:07:10 - rag_app - WARNING - [main.py:1311] - Failed to initialize OPIK: EOF when reading a line
+2026-02-07 11:07:10 - rag_app - INFO - [main.py:1318] - Initializing query cache service (Redis)...
+2026-02-07 11:07:11 - rag_app - INFO - [main.py:1324] - ✓ Query cache service initialized and connected!
+2026-02-07 11:07:11 - rag_app - INFO - [main.py:1325] -   Cache TTL: RAG=3600s, Embeddings=604800s, SQL Gen=86400s, SQL Results=900s
+2026-02-07 11:07:11 - rag_app - INFO - [main.py:1337] - Initializing Document RAG services...
+2026-02-07 11:07:13 - rag_app.vector_service - INFO - [vector_service.py:63] - Connected to Pinecone index: rag-documents
+2026-02-07 11:07:14 - rag_app - INFO - [main.py:1342] - ✓ Document RAG services initialized!
+2026-02-07 11:07:14 - rag_app - INFO - [main.py:1353] - Initializing Text-to-SQL service...
+2026-02-07 11:07:14 - rag_app.sql_service - INFO - [sql_service.py:298] - Initializing Text-to-SQL Service with Vanna 2.0 Agent...{database_url}
+2026-02-07 11:07:15 - rag_app.sql_service - INFO - [sql_service.py:68] - Configuring SQL LLM with deterministic settings: temperature=0.0, top_p=0.1, seed=42
+2026-02-07 11:07:15 - rag_app.sql_service - INFO - [sql_service.py:115] - Using Pinecone for SQL Agent memory (index: vanna-sql-training)
+2026-02-07 11:07:15 - rag_app.sql_service - INFO - [sql_service.py:135] - ✓ Vanna 2.0 Agent initialized successfully
+2026-02-07 11:07:15 - rag_app - INFO - [main.py:1355] - Training Vanna on database schema and examples...
+2026-02-07 11:07:15 - rag_app.sql_service - INFO - [sql_service.py:343] - Preparing schema context for Vanna 2.0...
+2026-02-07 11:07:15 - rag_app.sql_service - INFO - [sql_service.py:349] - ✓ Schema context prepared for Vanna 2.0 Agent!
+2026-02-07 11:07:15 - rag_app - INFO - [main.py:1357] - ✓ Text-to-SQL service initialized and trained!
+2026-02-07 11:07:15 - rag_app - INFO - [main.py:1368] - Initializing document cache service (S3/local)...
+2026-02-07 11:07:17 - rag_app.cache_service - WARNING - [cache_service.py:50] - Failed to initialize S3 storage: S3 bucket 'my-rag-cache-bucket' does not exist. Falling back to local.
+2026-02-07 11:07:17 - rag_app - INFO - [main.py:1370] - ✓ Document cache service initialized!
+2026-02-07 11:07:17 - rag_app - INFO - [main.py:1375] - ============================================================
+2026-02-07 11:07:17 - rag_app - INFO - [main.py:1376] - API is ready!
+2026-02-07 11:07:17 - rag_app - INFO - [main.py:1377] - ============================================================
+2026-02-07 11:10:12 - rag_app - INFO - [main.py:1392] - Shutting down Multi-Source RAG + Text-to-SQL API...
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1264] - Storage directories initialized: data\uploads, data\cached_chunks
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1266] - ============================================================
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1267] - Starting Multi-Source RAG + Text-to-SQL API...
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1268] - ============================================================
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1269] - Phase 0: Foundation Setup - COMPLETE
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1270] - Phase 1: Document RAG MVP - COMPLETE
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1271] - Phase 2: Text-to-SQL Foundation - COMPLETE
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1272] - Phase 3: Query Routing - COMPLETE
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1273] - Phase 4: Evaluation & Monitoring - COMPLETE
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1274] - Phase 5: Polish & Documentation - COMPLETE
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1275] - Phase 6: Docker Deployment - COMPLETE
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1276] - ============================================================
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1277] - ALL PHASES COMPLETE - PRODUCTION READY!
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1278] - ============================================================
+2026-02-07 11:10:23 - rag_app - INFO - [main.py:1284] - Initializing OPIK monitoring...
+2026-02-07 11:10:26 - rag_app - WARNING - [main.py:1311] - Failed to initialize OPIK: EOF when reading a line
+2026-02-07 11:10:26 - rag_app - INFO - [main.py:1318] - Initializing query cache service (Redis)...
+2026-02-07 11:10:27 - rag_app - INFO - [main.py:1324] - ✓ Query cache service initialized and connected!
+2026-02-07 11:10:27 - rag_app - INFO - [main.py:1325] -   Cache TTL: RAG=3600s, Embeddings=604800s, SQL Gen=86400s, SQL Results=900s
+2026-02-07 11:10:27 - rag_app - INFO - [main.py:1337] - Initializing Document RAG services...
+2026-02-07 11:10:30 - rag_app.vector_service - INFO - [vector_service.py:63] - Connected to Pinecone index: rag-documents
+2026-02-07 11:10:30 - rag_app - INFO - [main.py:1342] - ✓ Document RAG services initialized!
+2026-02-07 11:10:30 - rag_app - INFO - [main.py:1353] - Initializing Text-to-SQL service...
+2026-02-07 11:10:30 - rag_app.sql_service - INFO - [sql_service.py:298] - Initializing Text-to-SQL Service with Vanna 2.0 Agent...{database_url}
+2026-02-07 11:10:30 - rag_app.sql_service - INFO - [sql_service.py:68] - Configuring SQL LLM with deterministic settings: temperature=0.0, top_p=0.1, seed=42
+2026-02-07 11:10:30 - rag_app.sql_service - INFO - [sql_service.py:115] - Using Pinecone for SQL Agent memory (index: vanna-sql-training)
+2026-02-07 11:10:30 - rag_app.sql_service - INFO - [sql_service.py:135] - ✓ Vanna 2.0 Agent initialized successfully
+2026-02-07 11:10:30 - rag_app - INFO - [main.py:1355] - Training Vanna on database schema and examples...
+2026-02-07 11:10:30 - rag_app.sql_service - INFO - [sql_service.py:343] - Preparing schema context for Vanna 2.0...
+2026-02-07 11:10:30 - rag_app.sql_service - INFO - [sql_service.py:349] - ✓ Schema context prepared for Vanna 2.0 Agent!
+2026-02-07 11:10:30 - rag_app - INFO - [main.py:1357] - ✓ Text-to-SQL service initialized and trained!
+2026-02-07 11:10:30 - rag_app - INFO - [main.py:1368] - Initializing document cache service (S3/local)...
+2026-02-07 11:10:32 - rag_app.cache_service - WARNING - [cache_service.py:50] - Failed to initialize S3 storage: S3 bucket 'my-rag-cache-bucket' does not exist. Falling back to local.
+2026-02-07 11:10:32 - rag_app - INFO - [main.py:1370] - ✓ Document cache service initialized!
+2026-02-07 11:10:32 - rag_app - INFO - [main.py:1375] - ============================================================
+2026-02-07 11:10:32 - rag_app - INFO - [main.py:1376] - API is ready!
+2026-02-07 11:10:32 - rag_app - INFO - [main.py:1377] - ============================================================

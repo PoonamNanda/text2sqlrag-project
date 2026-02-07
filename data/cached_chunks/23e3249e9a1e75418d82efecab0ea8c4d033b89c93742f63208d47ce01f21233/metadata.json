@@ -1,0 +1,11 @@
+{
+  "document_id": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+  "original_filename": "rag.pdf",
+  "upload_timestamp": "2026-01-25T06:24:07.857851Z",
+  "file_size_bytes": 885323,
+  "chunk_count": 51,
+  "embedding_model": "text-embedding-3-small",
+  "chunk_size": 512,
+  "chunk_overlap": 50,
+  "file_extension": "pdf"
+}

@@ -45,8 +45,10 @@ COPY requirements.txt .
 # - Packages install to LAMBDA_TASK_ROOT for Lambda compatibility
 RUN --mount=from=uv,source=/uv,target=/bin/uv \
     --mount=type=cache,target=/root/.cache/uv \
-    uv pip install -r requirements.txt --target "${LAMBDA_TASK_ROOT}"
-
+    uv pip install -r requirements.txt \
+    --extra-index-url https://download.pytorch.org/whl/cpu \
+    --target "${LAMBDA_TASK_ROOT}"
+    
 # Copy application code AFTER dependencies
 # This ensures code changes don't invalidate the package cache layer
 COPY app/ ${LAMBDA_TASK_ROOT}/app/
@@ -75,7 +77,7 @@ RUN chmod -R 755 ${LAMBDA_TASK_ROOT}/app && \
 # To rebuild base image (only when system deps change):
 #   ./build-base-image.sh
 #
-FROM 685057748560.dkr.ecr.us-east-1.amazonaws.com/lambda-python-deps:3.12
+FROM 749174759759.dkr.ecr.us-east-1.amazonaws.com/lambda-python-deps:3.12
 
 # Copy everything from builder stage (permissions already fixed)
 COPY --from=builder ${LAMBDA_TASK_ROOT} ${LAMBDA_TASK_ROOT}

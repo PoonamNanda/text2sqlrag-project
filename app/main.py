@@ -992,7 +992,9 @@ async def unified_query(question: str, auto_approve_sql: bool = False, top_k: in
 
         # Route to SQL
         if route_type == "SQL":
+            logger.info(sql_service)
             if not sql_service:
+                logger.info("##########2SQL service not initialized - cannot generate SQL")
                 raise HTTPException(
                     status_code=503,
                     detail="SQL service not initialized. Please configure DATABASE_URL in .env file."
@@ -1135,6 +1137,7 @@ async def generate_sql(question: str):
     global sql_service
 
     if not sql_service:
+        logger.info("##########SQL service not initialized - cannot generate SQL")
         raise HTTPException(
             status_code=503,
             detail="SQL service not initialized. Please configure DATABASE_URL in .env file."
@@ -1184,6 +1187,7 @@ async def execute_sql(query_id: str, approved: bool = True):
     global sql_service
 
     if not sql_service:
+        logger.info("##########4SQL service not initialized - cannot generate SQL")
         raise HTTPException(
             status_code=503,
             detail="SQL service not initialized. Please configure DATABASE_URL in .env file."
@@ -1376,10 +1380,10 @@ def initialize_services():
 # Event handlers for startup/shutdown
 # NOTE: Startup event disabled for Lambda (initialization handled in lambda_handler.py)
 # Uncomment for local development with uvicorn
-# @app.on_event("startup")
-# async def startup_event():
-#     """Execute tasks on application startup."""
-#     initialize_services()
+@app.on_event("startup")
+async def startup_event():
+    """Execute tasks on application startup."""
+    initialize_services()
 
 
 @app.on_event("shutdown")

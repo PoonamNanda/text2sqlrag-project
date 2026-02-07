@@ -29,7 +29,7 @@ class Settings(BaseSettings):
     DATABASE_URL: Optional[str] = None  # Required for Text-to-SQL
 
     # OPIK Monitoring
-    OPIK_API_KEY: Optional[str] = None  # Optional for monitoring
+    OPIK_API_KEY: Optional[str] = "oeUTgWfyURGZdQhFVsXlBPCdi"  # Optional for monitoring
     OPIK_PROJECT_NAME: str = "Multi-Source-RAG"  # Add this line with your custom project name
 
     # Vanna 2.0 Configuration (Text-to-SQL)
@@ -52,12 +52,12 @@ class Settings(BaseSettings):
     USE_DOCKLING: bool = True  # Set to False for ARM64 to avoid PyTorch/ONNX errors
 
     # Storage Backend Configuration
-    STORAGE_BACKEND: str = "s3"  # Options: "local", "s3"
-    # UPLOAD_DIR: str = "data/uploads"
-    # CACHE_DIR: str = "data/cached_chunks"
+    STORAGE_BACKEND: str = "local"  # Options: "local", "s3"
+    UPLOAD_DIR: str = "data/uploads"
+    CACHE_DIR: str = "data/cached_chunks"
 
     # Storage paths (auto-detects Lambda environment)
-    @property
+    """ @property
     def UPLOAD_DIR(self) -> str:
         # Use /tmp in Lambda/production, data/ locally
         if self.ENVIRONMENT == "production" or self.STORAGE_BACKEND == "s3":
@@ -70,7 +70,7 @@ class Settings(BaseSettings):
         if self.ENVIRONMENT == "production" or self.STORAGE_BACKEND == "s3":
             return "/tmp/cached_chunks"
         return "data/cached_chunks"
-
+    """
     # S3 Storage Configuration (for Lambda deployment)
     S3_CACHE_BUCKET: str = "rag-cache-bucket"
     AWS_REGION: str = "us-east-1"
